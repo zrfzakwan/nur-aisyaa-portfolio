@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nur Aisyaa Ameera | HR Operations, Talent Acquisition, Payroll</title>
+<meta name="description" content="Portfolio of Nur Aisyaa Ameera Binti Azmi, a Human Resources professional in Kuala Lumpur working in HR operations, talent acquisition, and payroll and benefits administration.">
+<meta name="theme-color" content="#0a2e6e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a2e6e'/%3E%3Cpath d='M16 13v5M8 22v-4h16v4' fill='none' stroke='%238fc0ff' stroke-width='2'/%3E%3Crect x='11' y='6' width='10' height='7' rx='1.5' fill='%23fff'/%3E%3Crect x='4' y='21' width='8' height='6' rx='1.5' fill='%23fff'/%3E%3Crect x='20' y='21' width='8' height='6' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Idea: an org chart. Each HR function is a department; each piece of work reports to it. */
+:root{
+  color-scheme:light;
+  --navy:#0a2e6e;      /* hero, contact */
+  --deep:#06204f;      /* darkest blue */
+  --blue:#1559c7;      /* links, accents */
+  --sky:#8fc0ff;       /* lines and accents on navy */
+  --tint:#edf4fd;      /* pale section ground */
+  --line:#cfdff3;
+  --ink:#0d1f3c;
+  --mute:#4a5d7c;
+  --paper:#fff;
+}
+*,*::before,*::after{box-sizing:border-box}
+*{min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+p,li{text-wrap:pretty}
+.nb{white-space:nowrap}
+ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.hero a:focus-visible,.contact a:focus-visible,.contact button:focus-visible{outline-color:var(--sky)}
+.band{padding:clamp(52px,7vw,96px) max(5vw,20px)}
+.wrap{max-width:1180px;margin:0 auto}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line);padding:8px max(5vw,20px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px}
+.mark{font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none;color:var(--navy);padding:10px 0}
+nav ul{display:flex;margin-right:-12px}
+nav ul a{display:block;padding:10px 12px;font-weight:600;font-size:15px;text-decoration:none;border-radius:6px}
+nav ul a:hover{background:var(--tint);color:var(--blue)}
+
+/* Hero */
+.hero{background:var(--navy);color:#fff;padding-top:clamp(40px,5vw,72px)}
+.intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px 64px;align-items:center}
+h1{font-size:clamp(42px,6.2vw,76px);line-height:1;letter-spacing:-.035em}
+h1 span{display:block;color:var(--sky)}
+.ln-mask{padding-bottom:.16em;margin-bottom:-.16em}
+.role{font-size:clamp(18px,1.9vw,22px);font-weight:700;line-height:1.35;margin:22px 0 12px}
+.intro .about{color:#d5e4fa;font-size:17px;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:6px;border:1.5px solid currentColor;background:none;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn{transition:transform .14s cubic-bezier(.23,1,.32,1),background-color .2s ease}
+.btn.solid{background:#fff;border-color:#fff;color:var(--navy)}
+.btn.solid:hover{background:#dceaff;border-color:#dceaff}
+.hero .btn:not(.solid):hover{background:rgba(255,255,255,.12)}
+
+/* Personnel record */
+.record{background:#fff;color:var(--ink);border-radius:8px;overflow:hidden}
+.record h2{font-size:16px;letter-spacing:0;line-height:1.4;padding:14px 22px;background:#dceaff;color:var(--navy)}
+.record dl{padding:4px 22px 10px}
+.record dl>div{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.record dl>div:first-child{border-top:0}
+.record dt{color:var(--mute);font-size:15px;line-height:1.6}
+.record dd{font-weight:700;line-height:1.45}
+.record small{display:block;font-size:14px;font-weight:500;color:var(--mute)}
+
+/* Org chart */
+.org{--l:#5f93dd;--g:26px;margin-top:clamp(48px,6vw,76px)}
+.node{display:block;border-radius:6px;line-height:1.35}
+.root{width:max-content;max-width:100%;margin:0 auto;background:#fff;color:var(--navy);padding:13px 26px;text-align:center;font-weight:800;font-size:17px;position:relative}
+.root small{display:block;font-weight:500;font-size:14px;color:var(--mute)}
+.root::after{content:"";position:absolute;left:50%;top:100%;width:2px;margin-left:-1px;height:var(--g);background:var(--l);transform:scaleY(var(--stem,1));transform-origin:top}
+.depts{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin-top:var(--g)}
+.depts>li{position:relative;padding-top:var(--g)}
+.depts::before{content:"";position:absolute;top:0;left:calc((100% - 72px)/8 - 1px);right:calc((100% - 72px)/8 - 1px);height:2px;background:var(--l);transform:scaleX(var(--bar,1))}
+.depts>li::after{content:"";position:absolute;top:0;left:50%;width:2px;margin-left:-1px;height:var(--g);background:var(--l);transform:scaleY(var(--drop,1));transform-origin:top}
+.dept{background:var(--blue);color:#fff;font-weight:700;padding:12px 14px;text-align:center}
+.leaves>li{position:relative;padding:12px 0 0 30px}
+.leaves>li::before{content:"";position:absolute;left:14px;top:0;width:16px;height:36px;border-left:2px solid var(--l);border-bottom:2px solid var(--l)}
+.leaves>li:not(:last-child)::after{content:"";position:absolute;left:14px;top:0;bottom:0;width:2px;background:var(--l)}
+.leaf{border:1.5px solid var(--l);color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:12px 14px;min-height:48px;transition:background .2s,color .2s}
+.leaf:hover{background:#fff;color:var(--navy)}
+
+/* Section heads */
+.sec h2{font-size:clamp(32px,4.2vw,50px);letter-spacing:-.03em;color:var(--navy);max-width:20ch}
+.lede{color:var(--mute);font-size:18px;max-width:60ch;margin-top:14px}
+
+/* Chart that follows you through the work */
+.mini{position:sticky;top:62px;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);padding:0 max(5vw,20px) 12px;margin-top:8px}
+.mini .wrap{position:relative;padding-top:22px;--on:var(--blue);--off:#b9d0ee}
+.mini ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.mini li{position:relative}
+.mini .stem,.mini .bus,.mini .reach{position:absolute;display:block;height:2px;background:var(--off)}
+.mini .stem{left:50%;top:0;width:2px;margin-left:-1px;height:12px}
+.mini .bus{top:11px;left:calc((100% - 72px)/8 - 1px);right:calc((100% - 72px)/8 - 1px)}
+.mini .reach{top:11px;left:50%;width:50%;background:var(--on);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.77,0,.175,1)}
+.mini li::before{content:"";position:absolute;left:50%;top:-11px;width:2px;height:11px;margin-left:-1px;background:var(--off);transition:background-color .2s ease .2s}
+.mini a{display:block;text-align:center;font-weight:700;font-size:15px;line-height:1.3;padding:9px 8px;border-radius:6px;background:var(--tint);color:var(--navy);text-decoration:none;transition:background-color .25s ease .15s,color .25s ease .15s}
+.mini .short{display:none}
+.mini.live .stem{background:var(--on)}
+.mini li.on::before{background:var(--on)}
+.mini li.on a{background:var(--blue);color:#fff}
+@media(hover:hover){.mini li:not(.on) a:hover{background:#d3e4fb}}
+
+/* Work */
+.work-head{padding-bottom:30px}
+.jobs{padding-top:0}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 64px;align-items:center;padding-top:clamp(52px,6vw,84px)}
+.job:nth-of-type(even) .pic{order:-1}
+.fn{color:var(--blue);font-weight:700;margin-bottom:8px}
+.job h3{font-size:clamp(25px,2.7vw,34px);color:var(--navy);margin-bottom:14px}
+.job p:not(.fn){max-width:58ch}
+.pts{margin-top:16px;max-width:58ch}
+.pts li{position:relative;padding-left:22px;margin-top:9px}
+.pts li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--blue)}
+.pic{border-radius:10px;padding:clamp(22px,3vw,38px);min-height:340px;display:flex;flex-direction:column;justify-content:center;gap:24px}
+.pic figcaption{font-size:14px;line-height:1.5}
+.p-navy{background:var(--navy);color:#fff}.p-navy figcaption{color:#c9dcf8}
+.p-blue{background:var(--blue);color:#fff}.p-blue figcaption{color:#e4eeff}
+.p-tint{background:#dceaff;color:var(--ink)}.p-tint figcaption{color:#3b5074}
+
+/* Figure: one to fifty */
+.ring{position:relative;width:100%;max-width:520px;aspect-ratio:1.28;margin:0 auto}
+.ring svg{position:absolute;width:4.7%;left:var(--x);top:var(--y);margin:-3.05% 0 0 -2.35%;fill:#fff;overflow:visible}
+.ring svg.maybe{fill:none;stroke:var(--sky);stroke-width:1.6}
+.ring .one{position:absolute;left:50%;top:50%;width:17%;transform:translate(-50%,-50%);text-align:center;font-weight:700;font-size:15px;line-height:1.2}
+.ring .one svg{position:static;display:block;width:70%;margin:0 auto 5px;fill:var(--sky)}
+#sole-hr .pic{overflow:clip}
+
+/* Figure: payroll flow */
+.flow{display:grid;gap:34px}
+.fbox{background:#fff;border-radius:6px;padding:14px 16px;position:relative;line-height:1.4}
+.fbox b{display:block;font-size:17px;color:var(--navy)}
+.fbox span{font-size:14.5px;color:var(--mute)}
+.fbox.key{background:var(--navy)}
+.fbox.key b{color:#fff}.fbox.key span{color:#c9dcf8}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px 18px}
+.split .fbox::before,.split .fbox.down::after{content:"";position:absolute;left:50%;width:2px;margin-left:-1px;height:34px;background:var(--blue)}
+.split .fbox::before{top:-34px}
+
+/* Figure: alignment */
+.lanes{display:grid;gap:26px}
+.lane>b{display:block;margin-bottom:10px;font-size:16px}
+.track{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;align-items:center;font-size:14px;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.steps i{display:block;height:26px;border-radius:4px;background:rgba(255,255,255,.34)}
+.steps.local i{background:#fff}
+
+/* Figure: recruiting routes */
+.routes{width:100%;max-width:460px;height:auto;display:block;margin:0 auto;overflow:visible}
+.routes text{font:600 13.5px "Public Sans",system-ui,sans-serif;fill:#fff}
+.routes .d{fill:var(--navy);font-weight:700}
+.routes path{fill:none;stroke:var(--sky);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset 1.2s ease .1s}
+.js .wait .routes path{stroke-dashoffset:1}
+
+/* Figure: events */
+.events{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.events li{grid-column:span 2;background:#fff;border-radius:6px;padding:18px 10px 14px;text-align:center;font-weight:700;font-size:14.5px;line-height:1.3;color:var(--navy)}
+.events li:nth-child(n+4){grid-column:span 3}
+.events svg{display:block;width:56px;height:56px;margin:0 auto 10px;fill:none;stroke:var(--blue);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.events .f{fill:#bcd8ff}
+
+/* Experience */
+.exp{background:var(--tint)}
+.tl{position:relative;margin-top:52px;--rail:248px}
+.rail{position:absolute;left:var(--rail);top:14px;bottom:0;width:4px;margin-left:-2px;border-radius:2px;background:#c6daf3}
+.rail i{display:block;height:100%;border-radius:2px;background:var(--blue);transform-origin:top}
+.tl>li:not(.rail){position:relative;display:grid;grid-template-columns:200px minmax(0,1fr);gap:10px 96px;padding-bottom:60px}
+.tl>li:not(.rail):last-child{padding-bottom:8px}
+.tl>li:not(.rail)::before{content:"";position:absolute;z-index:1;left:var(--rail);top:5px;width:20px;height:20px;margin-left:-10px;border-radius:50%;border:4px solid var(--blue);background:var(--blue);box-shadow:0 0 0 5px var(--tint);transition:background-color .25s ease,border-color .25s ease}
+.tl.run>li:not(.rail):not(.on)::before{background:var(--tint);border-color:#a9c6eb}
+.when{font-weight:700;color:var(--blue);font-size:17px;padding-top:3px}
+.tl h3{font-size:24px;color:var(--navy)}
+.org-name{color:var(--mute);margin-top:4px}
+.duties{margin-top:18px;display:grid;gap:14px;max-width:72ch}
+.duties b{display:block;color:var(--navy)}
+.cgpa{margin-top:10px;font-weight:700}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px;margin-top:40px}
+.skills h3{font-size:18px;letter-spacing:-.01em;background:var(--navy);color:#fff;border-radius:6px;padding:13px 16px}
+.skills li{padding:11px 16px;border-bottom:1px solid var(--line);line-height:1.45}
+.tools{margin-top:60px;display:grid;grid-template-columns:minmax(0,.34fr) minmax(0,1fr);gap:16px 48px}
+.tools h3{font-size:24px;color:var(--navy)}
+.tools dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:4px 24px;padding:13px 0;border-bottom:1px solid var(--line)}
+.tools dl>div:first-child{padding-top:4px}
+.tools dt{color:var(--mute)}
+.tools dd{font-weight:700}
+
+/* Contact */
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px 64px;align-items:center}
+.contact h2{color:#fff}
+.contact p.say{color:#d5e4fa;font-size:18px;margin-top:14px;max-width:44ch}
+.cbox{background:#fff;color:var(--ink);border-radius:8px;padding:8px 26px}
+.cbox>div{padding:18px 0;border-top:1px solid var(--line)}
+.cbox>div:first-child{border-top:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
+.lab{display:block;font-size:14.5px;color:var(--mute)}
+.cbox a{font-weight:700;font-size:18px;color:var(--blue);overflow-wrap:anywhere;text-underline-offset:3px}
+.cbox a:hover{color:var(--navy)}
+.cbox .btn{color:var(--navy);min-width:98px}
+.cbox .btn:hover{background:var(--tint)}
+footer{background:var(--deep);color:#c9dcf8;font-size:14px;padding:20px max(5vw,20px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+
+@media(max-width:900px){
+  .intro,.job,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .job:nth-of-type(even) .pic{order:0}
+  .pic{min-height:0}
+  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  /* org chart turns into an indented tree */
+  .root{margin:0;text-align:left;padding:13px 18px}
+  .root::after{left:15px;height:var(--g)}
+  .depts{grid-template-columns:minmax(0,1fr);margin-top:0}
+  .depts>li{padding:16px 0 0 34px}
+  .depts::before{display:none}
+  .depts>li::before{content:"";position:absolute;left:14px;top:0;width:20px;height:40px;border-left:2px solid var(--l);border-bottom:2px solid var(--l)}
+  .depts>li::after{left:15px;height:auto;bottom:0;transform:none}
+  .depts>li:last-child::after{display:none}
+  .dept{text-align:left}
+  .tl{--rail:10px}
+  .tl>li:not(.rail){grid-template-columns:minmax(0,1fr);padding-left:40px;gap:4px}
+  .tools{grid-template-columns:minmax(0,1fr)}
+  .mini ul{gap:0 6px}
+  .mini .bus{left:calc((100% - 18px)/8 - 1px);right:calc((100% - 18px)/8 - 1px)}
+  .mini a{font-size:14px;padding:7px 2px}
+  .mini .full{display:none}.mini .short{display:inline}
+}
+@media(max-width:560px){
+  nav ul{margin:0 -10px;width:calc(100% + 20px);justify-content:space-between}
+  nav ul a{padding:10px}
+  .mark{padding:6px 0 0}
+  nav{top:-41px}
+  .mini{top:49px}
+  html{scroll-padding-top:62px}
+  .skills{grid-template-columns:minmax(0,1fr)}
+  .record dl>div{grid-template-columns:5.6em minmax(0,1fr)}
+  .ring .one{font-size:13px}
+  .routes text{font-size:15px;letter-spacing:-.02em}
+  .events li,.events li:nth-child(n+4){grid-column:span 3}
+  .events li:last-child{grid-column:1/-1}
+  .tools dl>div{grid-template-columns:minmax(0,1fr)}
+  .cbox{padding:6px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+@media print{nav,.mini,.btns,#copy{display:none}.hero,.contact,.pic,.skills h3,.dept{-webkit-print-color-adjust:exact;print-color-adjust:exact}.job,.tl>li{break-inside:avoid}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/SplitText.min.js"></script>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Nur Aisyaa Ameera</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <h1>Nur Aisyaa Ameera <span>Binti Azmi</span></h1>
+        <p class="role">HR operations, talent acquisition, and payroll and benefits administration</p>
+        <p class="about">I'm a Human Resources professional with 1.5 years of experience. I support HR operations for 70–80 employees at Olympus (Malaysia), from recruitment and onboarding to payroll, expatriate tax and government liaison.</p>
+        <div class="btns">
+          <a class="btn solid" href="#work">See my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <section class="record" aria-labelledby="rec-h">
+        <h2 id="rec-h">Personnel record</h2>
+        <dl>
+          <div><dt>Position</dt><dd>HR &amp; Admin Executive<small>Contractual, since August 2025</small></dd></div>
+          <div><dt>Company</dt><dd>Olympus (Malaysia) Sdn Bhd</dd></div>
+          <div><dt>Reports to</dt><dd>Director and Head of HR<small>Olympus Singapore</small></dd></div>
+          <div><dt>Education</dt><dd>Bachelor of Human Resource Management (Honours)<small>UiTM, CGPA 3.54</small></dd></div>
+          <div><dt>Location</dt><dd>Kuala Lumpur, Malaysia</dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <div class="org" role="group" aria-label="Organisation chart of my work, by HR function">
+      <div class="node root">Nur Aisyaa Ameera<small>Human Resources</small></div>
+      <ul class="depts">
+        <li><span class="node dept">People operations</span>
+          <ul class="leaves">
+            <li><a class="node leaf" href="#sole-hr">Sole HR at CIEF Worldwide</a></li>
+            <li><a class="node leaf" href="#standardisation">Global process standardisation</a></li>
+          </ul></li>
+        <li><span class="node dept">Payroll &amp; benefits</span>
+          <ul class="leaves">
+            <li><a class="node leaf" href="#payroll">Payroll for <span class="nb">70–80</span> employees</a></li>
+            <li><a class="node leaf" href="#payroll">Expatriate tax with Deloitte</a></li>
+          </ul></li>
+        <li><span class="node dept">Talent acquisition</span>
+          <ul class="leaves">
+            <li><a class="node leaf" href="#talent">Candidate sourcing</a></li>
+            <li><a class="node leaf" href="#talent">University career fairs</a></li>
+          </ul></li>
+        <li><span class="node dept">Engagement</span>
+          <ul class="leaves">
+            <li><a class="node leaf" href="#events">Company-wide events</a></li>
+            <li><a class="node leaf" href="#events">Hari Raya celebration</a></li>
+          </ul></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sec" id="work">
+  <div class="band work-head"><div class="wrap">
+    <h2>What I've been trusted with</h2>
+    <p class="lede">Five pieces of work from two companies. The chart follows you down and shows which function each one belongs to.</p>
+  </div></div>
+
+  <div class="mini" id="mini" role="navigation" aria-label="Work by HR function">
+    <div class="wrap">
+      <i class="stem"></i><i class="bus"></i><i class="reach"></i>
+      <ul>
+        <li><a href="#sole-hr"><span class="full">People operations</span><span class="short">People</span></a></li>
+        <li><a href="#payroll"><span class="full">Payroll &amp; benefits</span><span class="short">Payroll</span></a></li>
+        <li><a href="#talent"><span class="full">Talent acquisition</span><span class="short">Talent</span></a></li>
+        <li><a href="#events"><span class="full">Engagement</span><span class="short">Events</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="band jobs"><div class="wrap">
+
+    <article class="job" data-fn="0" id="sole-hr">
+      <div>
+        <p class="fn">People operations</p>
+        <h3>The only HR person for 40–50 employees</h3>
+        <p>From May to August 2025 I was the sole HR personnel at CIEF Worldwide Sdn Bhd, running day-to-day HR operations under the guidance of the CEO.</p>
+        <ul class="pts">
+          <li>Coordinated onboarding, integration and offboarding.</li>
+          <li>Processed payroll-related information and maintained leave records.</li>
+          <li>Prepared HR reports and kept confidential employee documentation in order.</li>
+        </ul>
+      </div>
+      <figure class="pic p-navy">
+        <div class="ring" id="ring" role="img" aria-label="One HR person at the centre, ringed by fifty figures. The outer ten are outlined, showing a workforce of 40 to 50 employees">
+          <div class="one"><svg viewBox="0 0 20 26" aria-hidden="true"><use href="#person"/></svg>One HR</div>
+        </div>
+        <figcaption>Approximately 40–50 employees. The outlined figures mark the range.</figcaption>
+      </figure>
+    </article>
+
+    <article class="job" data-fn="0" id="standardisation">
+      <div>
+        <p class="fn">People operations, 2026</p>
+        <h3>Bringing local HR processes in line with global ones</h3>
+        <p>I took part in global HR transition initiatives to align and standardise payroll and recruitment processes with Olympus' global operations.</p>
+        <ul class="pts">
+          <li>Supported process updates that improve consistency in HR service delivery.</li>
+          <li>Gained exposure to HR system updates.</li>
+        </ul>
+      </div>
+      <figure class="pic p-blue">
+        <div class="lanes" role="img" aria-label="Two sets of process steps, payroll and recruitment, with the local steps sliding into line with the global steps">
+          <div class="lane"><b>Payroll</b>
+            <div class="track"><span>Global</span><div class="steps"><i></i><i></i><i></i><i></i></div></div>
+            <div class="track"><span>Malaysia</span><div class="steps local"><i></i><i></i><i></i><i></i></div></div>
+          </div>
+          <div class="lane"><b>Recruitment</b>
+            <div class="track"><span>Global</span><div class="steps"><i></i><i></i><i></i><i></i></div></div>
+            <div class="track"><span>Malaysia</span><div class="steps local"><i></i><i></i><i></i><i></i></div></div>
+          </div>
+        </div>
+        <figcaption>Illustration only: the same steps, in the same order, everywhere.</figcaption>
+      </figure>
+    </article>
+
+    <article class="job" data-fn="1" id="payroll">
+      <div>
+        <p class="fn">Payroll &amp; benefits</p>
+        <h3>Monthly payroll and expatriate tax at Olympus</h3>
+        <p>I support monthly payroll for 70–80 employees across multiple departments and divisions, including regional staff and two Japanese expatriates.</p>
+        <ul class="pts">
+          <li>Administer employee claims, insurance coverage and benefits.</li>
+          <li>Liaise with Deloitte on monthly tax processing for the two expatriates.</li>
+          <li>Took on wider responsibility for Malaysia HR operations after two HR team members resigned, reporting directly to the Director and Head of HR in Olympus Singapore.</li>
+        </ul>
+      </div>
+      <figure class="pic p-tint">
+        <div class="flow">
+          <div class="fbox key"><b>Monthly payroll</b><span>70–80 employees, multiple departments and divisions</span></div>
+          <div class="split">
+            <div class="fbox"><b>All employees</b><span>Regional staff included</span></div>
+            <div class="fbox"><b>Two expatriates</b><span>From Japan</span></div>
+            <div class="fbox"><b>Benefits</b><span>Claims and insurance coverage</span></div>
+            <div class="fbox"><b>Deloitte</b><span>Monthly tax processing</span></div>
+          </div>
+        </div>
+        <figcaption>How the monthly work divides.</figcaption>
+      </figure>
+    </article>
+
+    <article class="job" data-fn="2" id="talent">
+      <div>
+        <p class="fn">Talent acquisition, 2025 to 2026</p>
+        <h3>Finding candidates and seeing them through to day one</h3>
+        <p>I have sourced candidates directly on job portals, coordinated with recruitment agencies, and represented the company at career fairs.</p>
+        <ul class="pts">
+          <li>Attended fairs at several Malaysian universities, including Universiti Malaya.</li>
+          <li>Liaised with hiring managers on job requirements and candidate specifications.</li>
+          <li>Coordinate candidate processing, interview scheduling and onboarding.</li>
+        </ul>
+      </div>
+      <figure class="pic p-navy" data-play>
+        <svg class="routes" viewBox="0 0 400 262" role="img" aria-label="Job portals, recruitment agencies and university career fairs all lead to interviews, then onboarding">
+          <path pathLength="1" d="M128 22 H150 C185 22 175 131 210 131 H226"/>
+          <path pathLength="1" d="M128 76 H150 C180 76 180 131 210 131 H226"/>
+          <path pathLength="1" d="M128 131 H226"/>
+          <path pathLength="1" d="M128 186 H150 C180 186 180 131 210 131 H226"/>
+          <path pathLength="1" d="M128 240 H150 C185 240 175 131 210 131 H226"/>
+          <path pathLength="1" d="M312 154 V204"/>
+          <g fill="none" stroke="#5f93dd" stroke-width="1.5">
+            <rect x="1" y="3" width="127" height="38" rx="5"/><rect x="1" y="57" width="127" height="38" rx="5"/><rect x="1" y="112" width="127" height="38" rx="5"/><rect x="1" y="167" width="127" height="38" rx="5"/><rect x="1" y="221" width="127" height="38" rx="5"/>
+          </g>
+          <text x="14" y="27">JobStreet</text><text x="14" y="81">Indeed</text><text x="14" y="136">Maukerja</text><text x="14" y="191">Agencies</text><text x="14" y="245">Career fairs</text>
+          <rect x="226" y="108" width="173" height="46" rx="5" fill="#fff"/><text class="d" x="242" y="136">Interview scheduling</text>
+          <rect x="226" y="204" width="173" height="46" rx="5" fill="#8fc0ff"/><text class="d" x="242" y="232">Onboarding</text>
+        </svg>
+        <figcaption>Sourcing channels used across both roles.</figcaption>
+      </figure>
+    </article>
+
+    <article class="job" data-fn="3" id="events">
+      <div>
+        <p class="fn">Engagement, 2025</p>
+        <h3>Events that bring the whole company together</h3>
+        <p>I worked with the General Affairs team to organise company-wide events, from festive celebrations to town halls.</p>
+        <ul class="pts">
+          <li>Helped organise Chinese New Year celebrations, kick-off meetings, appreciation dinners and town halls.</li>
+          <li>Assisted in coordinating the company's Hari Raya celebration to support engagement and workplace relationships.</li>
+        </ul>
+      </div>
+      <figure class="pic p-tint">
+        <ul class="events">
+          <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 4v7M28 43v9M24 47v5M32 47v5"/><ellipse class="f" cx="28" cy="27" rx="19" ry="14"/><path d="M28 13c-9 6-9 22 0 28M28 13c9 6 9 22 0 28"/><path d="M21 11h14M21 43h14"/></svg>Chinese New Year</li>
+          <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 2v5M28 45l-6 9M28 45l6 9"/><path class="f" d="M28 7l19 19-19 19L9 26z"/><path d="M21.700 13.300l19 19M15.300 19.700l19 19M34.300 13.300l-19 19M40.700 19.700l-19 19"/></svg>Hari Raya</li>
+          <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M14 6v46M9 52h10"/><path class="f" d="M14 9c10-6 18 6 30 0v21c-12 6-20-6-30 0z"/></svg>Kick-off meetings</li>
+          <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f" cx="28" cy="28" r="14"/><circle cx="28" cy="28" r="8"/><path d="M7 10v9c0 5 5 5 5 0v-9M9.500 23v23M49 46V10c-5 3-6 12-4 18h4"/></svg>Appreciation dinners</li>
+          <li><svg viewBox="0 0 56 56" aria-hidden="true"><rect class="f" x="20" y="4" width="16" height="27" rx="8"/><path d="M12 24c0 21 32 21 32 0M28 40v11M19 51h18"/></svg>Town halls</li>
+        </ul>
+        <figcaption>Events I helped organise.</figcaption>
+      </figure>
+    </article>
+  </div></div>
+</section>
+
+<section class="band sec exp" id="experience">
+  <div class="wrap">
+    <h2>Experience and education</h2>
+    <ol class="tl">
+      <li class="rail" aria-hidden="true"><i></i></li>
+      <li>
+        <p class="when">Aug 2025 to present</p>
+        <div>
+          <h3>HR &amp; Admin Executive</h3>
+          <p class="org-name">Olympus (Malaysia) Sdn Bhd, contractual</p>
+          <ul class="duties">
+            <li><b>Recruitment and talent acquisition</b>Coordinate with recruitment agencies on candidate processing, interview scheduling and recruitment administration, while managing onboarding and offboarding.</li>
+            <li><b>Payroll, benefits and expatriate tax</b>Support monthly payroll for 70–80 employees, administer claims, insurance coverage and benefits, and liaise with Deloitte on monthly tax processing for two Japanese expatriates.</li>
+            <li><b>HR operations and employee support</b>Manage operations across multiple departments and divisions, address employee enquiries, and coordinate with internal departments and external vendors.</li>
+            <li><b>Statutory compliance and government liaison</b>Liaise with HRD Corp on training grant applications, and with SOCSO and EPF on ad hoc statutory and HR-related matters.</li>
+            <li><b>Employee records</b>Maintain employee databases, personnel files and confidential HR documentation in line with company policies, SOPs and confidentiality requirements.</li>
+            <li><b>HR business partner</b>Support workforce administration and HR service delivery with HR leadership and cross-functional stakeholders.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Mar 2025 to Aug 2025</p>
+        <div>
+          <h3>HR Intern Trainee</h3>
+          <p class="org-name">CIEF Worldwide Sdn Bhd</p>
+          <ul class="duties">
+            <li><b>HR operations and workforce administration</b>Managed day-to-day HR operations for approximately 40–50 employees, as the sole HR personnel from May to August 2025.</li>
+            <li><b>Recruitment and candidate sourcing</b>Sourced candidates through JobStreet, Indeed and Maukerja, and liaised with hiring managers on job requirements.</li>
+            <li><b>Payroll and employee records</b>Processed payroll-related information, maintained leave records, updated employee databases and organised personnel files.</li>
+            <li><b>Employee lifecycle management</b>Coordinated recruitment administration, onboarding, integration and offboarding.</li>
+            <li><b>HR compliance and reporting</b>Prepared HR reports and updated administrative records in accordance with company policies and applicable labour requirements.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">2025</p>
+        <div>
+          <h3>Bachelor of Human Resource Management (Honours)</h3>
+          <p class="org-name">Universiti Teknologi MARA (UiTM)</p>
+          <p class="cgpa">CGPA 3.54</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2023</p>
+        <div>
+          <h3>Matriculation Programme, Accounting Module</h3>
+          <p class="org-name">Selangor Matriculation College</p>
+          <p class="cgpa">CGPA 3.96</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band sec" id="skills">
+  <div class="wrap">
+    <h2>Skills, by function</h2>
+    <div class="skills">
+      <div><h3>People operations</h3><ul><li>Employee lifecycle management</li><li>HR reporting and database management</li><li>Statutory compliance and government liaison</li></ul></div>
+      <div><h3>Payroll &amp; benefits</h3><ul><li>Payroll processing</li><li>Tax administration</li><li>Employee benefits and claims administration</li></ul></div>
+      <div><h3>Talent acquisition</h3><ul><li>Recruitment coordination</li><li>Candidate sourcing</li><li>Onboarding and offboarding</li></ul></div>
+      <div><h3>Engagement</h3><ul><li>Employee relations and engagement</li><li>Vendor and stakeholder coordination</li><li>Company event coordination</li></ul></div>
+    </div>
+    <div class="tools">
+      <h3>Systems and languages</h3>
+      <dl>
+        <div><dt>Enterprise resource planning</dt><dd>SAP, Unit4</dd></div>
+        <div><dt>HRMS and talent management</dt><dd>TalentCloud, AutoCount HRMS</dd></div>
+        <div><dt>Collaboration</dt><dd>Lark</dd></div>
+        <div><dt>Office tools</dt><dd>Microsoft Excel, Word, PowerPoint</dd></div>
+        <div><dt>Languages</dt><dd>English, Malay</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="band sec contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="say">For anything on HR operations, talent acquisition, or payroll and benefits, reach me by email or LinkedIn.</p>
+    </div>
+    <div class="cbox">
+      <div>
+        <div><span class="lab">Email</span><a id="email" href="mailto:aisyaaameeraazmi@gmail.com">aisyaaameeraazmi@gmail.com</a></div>
+        <button class="btn" type="button" id="copy" aria-live="polite">Copy</button>
+      </div>
+      <div><span class="lab">LinkedIn</span><a href="https://www.linkedin.com/in/nur-aisyaa-ameera-027648318" target="_blank" rel="noopener">linkedin.com/in/nur-aisyaa-ameera-027648318</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>Nur Aisyaa Ameera Binti Azmi</span><span>Kuala Lumpur, Malaysia</span></div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="person" viewBox="0 0 20 26"><circle cx="10" cy="6" r="5"/><path d="M1 25v-4a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8v4z"/></symbol></svg>
+
+<script>
+(function(){
+  // Rings of people: 16 + 24 solid, then 10 outlined for the 40-50 range
+  var ring = document.getElementById('ring'), people = '';
+  [[16,20.5,26],[24,33.5,41],[10,46.5,46.5]].forEach(function(r, k){
+    for (var i = 0; i < r[0]; i++) {
+      var a = (i + (k === 1 ? .5 : 0)) / r[0] * Math.PI * 2 - Math.PI / 2;
+      if (k === 2) a = (i < 5 ? 0 : Math.PI) + (i % 5 - 2) * .5;   // five on each side
+      people += '<svg viewBox="0 0 20 26" aria-hidden="true" data-a="' + a.toFixed(3) + '"' + (k === 2 ? ' class="maybe"' : '') +
+        ' style="--x:' + (50 + r[1] * Math.cos(a)).toFixed(2) + '%;--y:' + (50 + r[2] * Math.sin(a)).toFixed(2) + '%"><use href="#person"/></svg>';
+    }
+  });
+  ring.insertAdjacentHTML('beforeend', people);
+
+  // Recruiting lines draw once, when they scroll into view
+  var calm = matchMedia('(prefers-reduced-motion:reduce)').matches, figs = document.querySelectorAll('[data-play]');
+  if ('IntersectionObserver' in window && !calm) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.remove('wait'); io.unobserve(e.target); } });
+    }, {threshold:.35});
+    figs.forEach(function(f){ f.classList.add('wait'); io.observe(f); });
+    addEventListener('beforeprint', function(){ figs.forEach(function(f){ f.classList.remove('wait'); }); });
+  }
+
+  // Copy email, with a fallback that selects the address
+  var btn = document.getElementById('copy'), mail = document.getElementById('email'), t;
+  btn.addEventListener('click', function(){
+    function say(s){ btn.textContent = s; clearTimeout(t); t = setTimeout(function(){ btn.textContent = 'Copy'; }, 2000); }
+    function select(){ var r = document.createRange(); r.selectNodeContents(mail); var s = getSelection(); s.removeAllRanges(); s.addRange(r); say('Selected'); }
+    if (navigator.clipboard) navigator.clipboard.writeText(mail.textContent).then(function(){ say('Copied'); }, select);
+    else select();
+  });
+})();
+
+// Motion. Without GSAP the page is complete and still.
+(function(){
+  if (!window.gsap || !window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  if (window.SplitText) gsap.registerPlugin(SplitText);
+  var $ = gsap.utils.toArray, mm = gsap.matchMedia();
+
+  // Opening: name, then supporting text, then the record card
+  mm.add('(prefers-reduced-motion: no-preference)', function(){
+    if (window.SplitText) SplitText.create('h1', {type:'lines', mask:'lines', linesClass:'ln', autoSplit:true, onSplit:function(self){
+      return gsap.from(self.lines, {yPercent:115, duration:1, ease:'power4.out', stagger:.11, onComplete:function(){ self.revert(); }});
+    }});
+    gsap.timeline({defaults:{ease:'power3.out', clearProps:'transform,opacity'}})
+      .from('.role, .about', {y:14, opacity:0, duration:.7}, .4)
+      .from('.record', {y:24, opacity:0, duration:.8}, .45)
+      .from('.btns', {y:8, opacity:0, duration:.5}, .62);
+  });
+
+  // Organisation chart draws from the top down
+  mm.add({wide:'(min-width:761px) and (prefers-reduced-motion: no-preference)', narrow:'(max-width:760px) and (prefers-reduced-motion: no-preference)'}, function(c){
+    var tl = gsap.timeline({delay: scrollY < 50 ? .7 : 0, defaults:{ease:'power3.out'}, scrollTrigger:{trigger:'.org', start:'top 90%'}});
+    tl.from('.root', {opacity:0, y:-10, duration:.45, clearProps:'transform,opacity'});
+    if (c.conditions.wide) {
+      tl.fromTo('.root', {'--stem':0}, {'--stem':1, duration:.25, ease:'none'}, .3)
+        .fromTo('.depts', {'--bar':0}, {'--bar':1, duration:.6, ease:'power2.inOut'}, .5)
+        .fromTo('.depts', {'--drop':0}, {'--drop':1, duration:.22, ease:'none'}, 1)
+        .from('.dept', {opacity:0, y:-10, duration:.4, stagger:{each:.06, from:'center'}, clearProps:'transform,opacity'}, 1.14)
+        .fromTo('.leaves', {clipPath:'inset(0% 0% 100% 0%)'}, {clipPath:'inset(0% 0% 0% 0%)', duration:.75, stagger:{each:.07, from:'center'}, clearProps:'clipPath'}, 1.36);
+    } else {
+      tl.fromTo('.depts', {clipPath:'inset(0% 0% 100% 0%)'}, {clipPath:'inset(0% 0% 0% 0%)', duration:1.6, ease:'power1.inOut', clearProps:'clipPath'}, .3);
+    }
+  });
+
+  // The following chart: light the reporting line to the function on screen.
+  // This shows where you are, so it stays on (without the slide) under reduced motion.
+  var mini = document.getElementById('mini'), reach = mini.querySelector('.reach'), items = $('#mini li');
+  function light(n){
+    mini.classList.toggle('live', n >= 0);
+    items.forEach(function(li, i){
+      li.classList.toggle('on', i === n);
+      if (i === n) li.firstElementChild.setAttribute('aria-current','true'); else li.firstElementChild.removeAttribute('aria-current');
+    });
+    var x = 0;
+    if (n >= 0) { var w = mini.firstElementChild.clientWidth, li = items[n]; x = (li.offsetLeft + li.offsetWidth / 2 - w / 2) / (w / 2); }
+    reach.style.transform = 'scaleX(' + x + ')';
+  }
+  var jobs = $('.job'), now = -1;
+  function where(){
+    var line = innerHeight * .5, n = -1;
+    jobs.forEach(function(j){ if (j.firstElementChild.getBoundingClientRect().top < line || j.lastElementChild.getBoundingClientRect().top < line) n = +j.dataset.fn; });
+    if (n !== now) light(now = n);
+  }
+  ScrollTrigger.create({trigger:'.jobs', start:'top bottom', end:'bottom top', onUpdate:where, onRefresh:function(){ now = -2; where(); }});
+
+  mm.add('(prefers-reduced-motion: no-preference)', function(){
+    // Fifty people gather around one HR
+    var crowd = $('#ring > svg'), rand = gsap.utils.random;
+    crowd.forEach(function(el){ el._f = rand(.55, 1.05); el._s = rand(.5, 1.1); });
+    gsap.set(crowd, {
+      x:function(i, el){ return Math.cos(+el.dataset.a + el._s) * el.parentNode.clientWidth * el._f; },
+      y:function(i, el){ return Math.sin(+el.dataset.a + el._s) * el.parentNode.clientWidth * el._f; },
+      rotation:function(i, el){ return el._s * 70; }, opacity:0
+    });
+    gsap.timeline({scrollTrigger:{trigger:'#ring', start:'top 82%', end:'center 50%', scrub:.6}})
+      .to(crowd, {x:0, y:0, rotation:0, opacity:1, duration:.7, ease:'power2.out', stagger:{amount:.35}});
+
+    // Malaysia's steps fall into line with the global ones
+    var off = [[-34,9,-5,.72],[26,-8,4,.6],[-22,11,6,.66],[30,-6,-4,.8],[28,-9,5,.7],[-30,8,-6,.62],[20,10,4,.76],[-26,-8,-5,.66]];
+    gsap.set('.steps.local i', {xPercent:function(i){ return off[i][0]; }, y:function(i){ return off[i][1]; }, rotation:function(i){ return off[i][2]; }, scaleX:function(i){ return off[i][3]; }});
+    gsap.timeline({scrollTrigger:{trigger:'.lanes', start:'top 74%', end:'center 46%', scrub:.6}})
+      .to('.steps.local i', {xPercent:0, y:0, rotation:0, scaleX:1, duration:.5, ease:'power2.inOut', stagger:.06});
+
+    // Timeline fills from job to job
+    var tl = document.querySelector('.tl'); tl.classList.add('run');
+    gsap.fromTo('.rail i', {scaleY:0}, {scaleY:1, ease:'none', scrollTrigger:{trigger:'.rail', start:'top 62%', end:'bottom 62%', scrub:true}});
+    $('.tl > li:not(.rail)').forEach(function(li){
+      ScrollTrigger.create({trigger:li, start:'top+=14 62%', end:99999, toggleClass:'on'});
+    });
+    return function(){ tl.classList.remove('run'); };
+  });
+
+  if (document.fonts) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); });
+  addEventListener('beforeprint', function(){ mm.revert(); });   // print the finished page
+})();
+</script>
+</body>
+</html>
